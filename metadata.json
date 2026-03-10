@@ -1,0 +1,5 @@
+{
+  "name": "StockEase",
+  "description": "Mobile-first restaurant inventory management app with barcode scanning and purchase order tracking.",
+  "requestFramePermissions": ["camera"]
+}
